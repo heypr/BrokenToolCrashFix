@@ -1,0 +1,16 @@
+{
+  "Group": "heypr",
+  "Name": "BrokenToolCrashFix",
+  "Version": "1.0.0",
+  "Description": "Prohibits crashes caused by placing broken tools into containers.",
+  "Authors": [
+    {
+      "Name": "heypr"
+    }
+  ],
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "dev.heypr.BrokenToolCrashFix.BrokenToolCrashFix"
+}
